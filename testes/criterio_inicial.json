@@ -1,0 +1,51 @@
+{
+ "desenho": "curvas R1-R10 normalizadas por s(100), distancia MSE a curva media, tolerancia C5 do JSON, familias de 1000, semente 7",
+ "tolerancia_C5": 0.4140925010111381,
+ "curva_media_norm": [
+  0.20741657481859863,
+  0.8710020429485562,
+  0.9260650602420679,
+  1.2608937011021526,
+  1.0
+ ],
+ "reais_distancias": [
+  0.03936409350474501,
+  0.18778418001099667,
+  0.11937349450001888,
+  0.06544970306807309,
+  0.1992437271093585,
+  0.6455171548767369,
+  0.04977590998240592,
+  0.010694698959017576,
+  0.19540336524268834,
+  0.0712132604815858
+ ],
+ "reais_dentro": 9,
+ "embaralhadas_passam_pct": 62.9,
+ "aleatorias_passam_pct": 70.1,
+ "nomeadas": {
+  "plana_1": {
+   "distancia": 0.1436721714775033,
+   "passa": true
+  },
+  "invertida": {
+   "distancia": 0.31208159638801714,
+   "passa": true
+  },
+  "plana_0_2": {
+   "distancia": 0.5485929327931435,
+   "passa": false
+  },
+  "zero": {
+   "distancia": 0.8498231231220534,
+   "passa": false
+  }
+ },
+ "alvo": {
+  "reais_dentro": 9,
+  "embaralhadas_passam_pct": 62.9,
+  "aleatorias_passam_pct": 70.1,
+  "plana_1_distancia": 0.1437,
+  "invertida_distancia": 0.3121
+ }
+}

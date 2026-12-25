@@ -1,0 +1,81 @@
+{
+ "desenho": "R1, 5 lags proprios vs +lag1 do vizinho, OLS, modo comum removido, treino reps 1-2, teste rep 3, 84 ligados / 84 nao ligados, semente 7",
+ "degraus": {
+  "0": {
+   "ligados": {
+    "mediana_pct": -1.8527109069294484e-05,
+    "media_pct": 4.400316962322491e-05,
+    "media_aparada_10pct": -0.00015796970326865107
+   },
+   "nao_ligados": {
+    "mediana_pct": -6.670217051162258e-05,
+    "media_pct": -0.012718533462391168,
+    "media_aparada_10pct": -0.001056626218156527
+   }
+  },
+  "25": {
+   "ligados": {
+    "mediana_pct": 1.5166132017743867,
+    "media_pct": -2.0088881674447987,
+    "media_aparada_10pct": 1.8830049793757335
+   },
+   "nao_ligados": {
+    "mediana_pct": 1.1326154356234837,
+    "media_pct": 0.5989155838240843,
+    "media_aparada_10pct": 1.4012497742771284
+   },
+   "alvo_mediana_pct": {
+    "ligados": 1.52,
+    "nao_ligados": 1.13
+   }
+  },
+  "50": {
+   "ligados": {
+    "mediana_pct": 0.5183660610866309,
+    "media_pct": 1.5668304016222736,
+    "media_aparada_10pct": 1.8583781710103886
+   },
+   "nao_ligados": {
+    "mediana_pct": 1.31584016940479,
+    "media_pct": -2.882317265284047,
+    "media_aparada_10pct": 1.8408364233633838
+   },
+   "alvo_mediana_pct": {
+    "ligados": 0.52,
+    "nao_ligados": 1.32
+   }
+  },
+  "75": {
+   "ligados": {
+    "mediana_pct": 1.7067356416013917,
+    "media_pct": 1.7814473712254952,
+    "media_aparada_10pct": 1.8631214318360283
+   },
+   "nao_ligados": {
+    "mediana_pct": 0.42872577559177405,
+    "media_pct": 0.33037233301452845,
+    "media_aparada_10pct": 0.7013699339771724
+   },
+   "alvo_mediana_pct": {
+    "ligados": 1.71,
+    "nao_ligados": 0.43
+   }
+  },
+  "100": {
+   "ligados": {
+    "mediana_pct": 1.6158770349753357,
+    "media_pct": 1.8379259711169649,
+    "media_aparada_10pct": 1.7137876553957772
+   },
+   "nao_ligados": {
+    "mediana_pct": 0.7593907229364121,
+    "media_pct": 0.4323290652803677,
+    "media_aparada_10pct": 1.1857422102418032
+   },
+   "alvo_mediana_pct": {
+    "ligados": 1.62,
+    "nao_ligados": 0.76
+   }
+  }
+ }
+}

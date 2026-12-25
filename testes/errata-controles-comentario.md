@@ -1,0 +1,2 @@
+# Errata do comentário de controles.py, 24 de dezembro de 2026
+O comentário congelado na linha 4 de controles.py justifica a margem 0,10 como metade da distância entre nível sem acoplamento ~0,21 e nível acoplado ~0,87–1,26. A aritmética está errada: metade da distância é 0,3318 ou 0,5267. A margem 0,10 foi pré-registrada antes do resultado e permanece; o que cai é só a justificativa escrita. O arquivo congelado fica como registro, sem reescrita; esta errata corrige a justificativa.
